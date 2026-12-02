@@ -1,120 +1,84 @@
-# Hi, I'm Majid Alinejad 👋
+# Hey there, I'm Majid! 👋
 
-### Senior Frontend Engineer | React · Next.js · Angular | Exploring Backend & Distributed Systems
+### `console.log("Welcome to my GitHub! 🚀");`
 
-I'm a software engineer with **10 years of experience in frontend development**, specializing in building modern, scalable web applications.
+I'm a developer who loves turning ideas into working software.
 
-My professional experience includes fintech platforms, healthcare applications, real-time communication systems, and flight reservation platforms. I've also led frontend development teams, worked across the full development lifecycle, and contributed to backend services.
-
-Currently, I'm expanding my engineering expertise into **backend development, distributed systems, and cloud-native architecture**, with a focus on building scalable multi-tenant SaaS applications.
-
----
-
-## 👨‍💻 About Me
-
-- 💼 10 years of professional frontend development experience.
-- ⚛️ Strong experience with React, Next.js, Angular, and TypeScript.
-- 🏗️ Experience leading frontend teams and designing application architecture.
-- 🔌 Hands-on experience with REST APIs, authentication, and real-time communication.
-- 🚀 Currently building a multi-tenant SaaS platform using Go, NestJS, Django, and Kubernetes.
-- 🌍 Interested in remote opportunities and relocation to Europe, especially Austria.
-
-## 🛠️ Technical Skills
-
-**Frontend**
-- React, Next.js, Angular
-- TypeScript, JavaScript
-- Redux, Zustand, TanStack Query
-- Tailwind CSS, Material UI, Ant Design
-- Responsive UI, PWA, RTL
-
-**Backend**
-- Node.js, NestJS
-- Go, Gin
-- Python, Django
-- REST APIs, JWT, OAuth 2.0
-
-**Databases & Messaging**
-- PostgreSQL
-- Redis
-- RabbitMQ
-- Prisma
-- MinIO / S3-compatible storage
-
-**Infrastructure & DevOps**
-- Docker
-- Kubernetes / k3d
-- Linux
-- Prometheus, Grafana
-- Git and CI/CD fundamentals
-
-**Identity & Authorization**
-- ZITADEL
-- OpenFGA
-- Auth.js
+💻 **10+ years building for the web**
+⚛️ React · Next.js · Angular · TypeScript
+🧠 Currently exploring Go, Django, distributed systems & AI
+☕ Powered by curiosity, coffee, and occasionally debugging at 2 AM.
 
 ---
 
-## 🚀 Featured Project
+## 🧑‍🚀 A little about me
 
-### SaaS Tenant Platform
-
-An ongoing engineering project focused on designing and building a multi-tenant SaaS platform with independent services and distributed infrastructure.
-
-The project is helping me deepen my knowledge of backend engineering, system design, asynchronous communication, and cloud-native technologies.
-
-**Architecture and repositories:**
-
-| Repository | Technology | Responsibility |
-|---|---|---|
-| [saas-front-app](https://github.com/saas-tenant/saas-front-app) | Next.js, TypeScript | Frontend application |
-| [auth-service](https://github.com/saas-tenant/auth-service) | NestJS, Prisma | Authentication and tenant management |
-| [project-service](https://github.com/saas-tenant/project-service) | Go, Gin | Project API and file management |
-| [worker-service](https://github.com/saas-tenant/worker-service) | Python, Django | Background event processing |
-| [infrastructure](https://github.com/saas-tenant/infrastructure) | Docker, Kubernetes | Infrastructure and deployment |
-
-**Engineering milestones:**
-- Multi-tenant authentication with ZITADEL and Auth.js.
-- Internal service-to-service authentication using RS256 JWTs.
-- Tenant-aware APIs and PostgreSQL persistence.
-- Redis caching and cache invalidation.
-- RabbitMQ event publishing, consumer acknowledgments, retries, and dead-letter queues.
-- MinIO object storage with authenticated file upload, download, and listing.
-- Kubernetes-based local infrastructure.
-
-**Explore the project:** [github.com/saas-tenant](https://github.com/saas-tenant)
+- 🔭 Building a multi-tenant SaaS platform from scratch.
+- 🌱 Learning how distributed systems work under the hood.
+- 🛠️ Moving between frontend, backend, infrastructure, and AI.
+- 🧩 I enjoy solving engineering problems more than arguing about semicolons.
+- 🌍 Open to remote opportunities and relocation.
+- 🎯 Always learning something new. Always building something.
 
 ---
 
-## 💼 Professional Experience
+## 🧰 My toolbox
 
-My professional background includes:
-
-- **Healthcare:** Led a frontend team of seven developers and contributed to a clinical application deployed across multiple clinics in Dubai.
-- **Fintech:** Developed multiple trading applications using React.
-- **Real-time Communication:** Built React applications integrating Twilio SDK, browser media APIs, video, and voice calls.
-- **Flight Reservation:** Worked as a Full-Stack Web Developer using Next.js and NestJS.
-
----
-
-## 📚 Currently Learning
-
-I'm continuously expanding my knowledge in:
-
-- Distributed systems and microservice architecture.
-- Go backend development and system design.
-- Multi-tenant database and authorization strategies.
-- Event-driven architecture and message reliability.
-- Kubernetes and production infrastructure.
-- AI engineering fundamentals and practical integration.
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind,mui](https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind,mui)" />
+&#x20; \<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,go,python,django,postgres,redis,rabbitmq,docker,kubernetes](https://skillicons.dev/icons?i=nodejs,nestjs,go,python,django,postgres,redis,rabbitmq,docker,kubernetes)" />
+&#x20; \<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,bash,vscode,prometheus,grafana](https://skillicons.dev/icons?i=git,github,linux,bash,vscode,prometheus,grafana)" />
+\</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 Things I'm building
 
-- GitHub: [@MajidAlinejad](https://github.com/MajidAlinejad)
-- SaaS Tenant: [github.com/saas-tenant](https://github.com/saas-tenant)
+### 🏢 SaaS Tenant — Multi-tenant SaaS Platform
+
+A playground for exploring real-world backend architecture, service communication, authentication, and infrastructure.
+
+| Repository                                                           | What it does                      |
+| -------------------------------------------------------------------- | --------------------------------- |
+| [🖥️ Frontend](https://github.com/saas-tenant/saas-front-app)        | Next.js application               |
+| [🔐 Auth Service](https://github.com/saas-tenant/auth-service)       | NestJS authentication and tenancy |
+| [⚙️ Project Service](https://github.com/saas-tenant/project-service) | Go-based project and file API     |
+| [🐍 Worker Service](https://github.com/saas-tenant/worker-service)   | Django background processing      |
+| [☸️ Infrastructure](https://github.com/saas-tenant/infrastructure)   | Docker and Kubernetes setup       |
+
+[Explore the whole organization →](https://github.com/saas-tenant)
 
 ---
 
-*I enjoy building software, understanding how systems work under the hood, and continuously growing as an engineer.*
+## 🧪 Other experiments & projects
+
+Not everything is a SaaS platform! Here are some other things I've built, explored, or learned from:
+
+- 🔗 [**Project name**](REPOSITORY_URL) — Short description of what it does.
+- 🔗 [**Project name**](REPOSITORY_URL) — Short description of what it does.
+- 🔗 [**Project name**](REPOSITORY_URL) — Short description of what it does.
+
+---
+
+## 📊 GitHub corner
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MajidAlinejad&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=MajidAlinejad\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MajidAlinejad&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MajidAlinejad\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=MajidAlinejad&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=MajidAlinejad\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Let's connect
+
+If you want to talk about frontend architecture, backend engineering, SaaS systems, or just share something cool you've built:
+
+- 🐙 [GitHub](https://github.com/MajidAlinejad)
+- 🏢 [SaaS Tenant](https://github.com/saas-tenant)
+
+---
+
+\<p align="center">
+&#x20; \<i>"Stay curious. Keep building. Break things (preferably in development)."\</i> 🚀
+\</p>
